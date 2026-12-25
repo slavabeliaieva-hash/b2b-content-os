@@ -1,0 +1,25 @@
+name: Content proposal
+description: Suggest a template, opening, topic or industry. No code needed
+labels: [content]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: What is it?
+      options: [Industry or topic, Template, Opening or ending, Improvement to existing text]
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: Your proposal
+      description: For topics, include the problem, what it costs, the common myth, the better idea, five steps, one metric and a question.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Please confirm
+      options:
+        - label: This is my own work and contains no invented statistics
+          required: true

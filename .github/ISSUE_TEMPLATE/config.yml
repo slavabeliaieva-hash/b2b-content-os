@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: User guide
+    url: https://github.com/slavabeliaieva-hash/b2b-content-os/blob/main/docs/user-guide.md
+    about: Check here first if you have a question about how something works

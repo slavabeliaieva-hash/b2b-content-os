@@ -1,0 +1,589 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//B2B Content OS//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:example-1@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20261230T083000
+DTEND:20261230T084500
+SUMMARY:LinkedIn: What we got wrong about customer onboarding
+DESCRIPTION:We got customer onboarding wrong before we got it right.\n\nOu
+ r first version had 14 emails\, a welcome video and a certificate. Custom
+ ers opened the emails. Then they went quiet.\n\nIn March\, one of them to
+ ld us on a call: “I know everything your product can do. I still haven'
+ t done anything with it.”\n\nThat sentence cost us a sprint and saved u
+ s a year.\n\nWe deleted 11 of the 14 emails. Now we ask every new account
+  to finish one thing in the first week. They find a single customer who i
+ s about to stall.\n\nOne finished workflow taught people more than all ou
+ r emails did.\n\nWhat is the one thing you want a new account to finish?\
+ n\n#Onboarding #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-2@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270101T120000
+DTEND:20270101T121500
+SUMMARY:X: Thread: customer onboarding step by step
+DESCRIPTION:1/6 Most onboarding plans list everything a customer could do.
+ \n\nA good one names the single thing they must do.\n\nHere is how we fin
+ d it:\n\n2/6 Pull up ten customers who renewed twice.\n\nWrite down what 
+ each of them had finished by day 14. Ignore logins. Look for completed wo
+ rk.\n\n3/6 Do the same for ten who cancelled.\n\nThe action that appears 
+ in the first list and is missing from the second is your candidate.\n\n4/
+ 6 Now remove every setup step that does not lead there.\n\nThis is the un
+ comfortable part. Somebody on your team built those steps.\n\n5/6 Give ea
+ ch new account a named owner and one check on day 14: finished or not?\n\
+ nIf not\, call. An email will not do it.\n\n6/6 Track one number: time to
+  first value.\n\nIt moves weeks before retention does\, so you still have
+  time to act.\n\nWhat is the action in your product?
+END:VEVENT
+BEGIN:VEVENT
+UID:example-4@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270104T083000
+DTEND:20270104T084500
+SUMMARY:LinkedIn: The one number for feature adoption
+DESCRIPTION:If you track one number for feature adoption\, make it repeat 
+ use in week two.\n\nThe reason: trying a feature once is curiosity\, usin
+ g it again is adoption.\n\nYou do not need a new tool to start:\n\n→ Wr
+ ite down today's figure\, even if it is a rough one\n→ Check it on the 
+ same day every week\n→ Note what changed when it moves\n\nThe trap is r
+ eaching for the usual fix. People assume that low adoption means you need
+  a better announcement. In practice\, most features fail because they sit
+  outside the job the user came to do.\n\nWhich feature did you ship last 
+ year that nobody uses?\n\n#FeatureAdoption #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-5@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270104T120000
+DTEND:20270104T121500
+SUMMARY:X: In one line: the handoff from sales to customer success
+DESCRIPTION:Three questions answered out loud beat a ten-page document.\n\
+ nWhere to start: ask sales why the customer bought now.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-6@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270105T083000
+DTEND:20270105T084500
+SUMMARY:LinkedIn: Playbook: churn prevention
+DESCRIPTION:Churn prevention\, in 5 steps:\n\n1. List your last ten cancel
+ lations and the last useful thing each account did\n2. Find the behaviour
+  that dropped first\n3. Set an alert on that behaviour\, not on login cou
+ nts\n4. Reach out with help\, not a discount\n5. Record the real reason n
+ ext to the stated reason\n\nWhy this order works: price is the reason peo
+ ple give when they never built a habit.\n\nThe number to watch is weekly 
+ active teams per account\, because one enthusiastic user can hide an acco
+ unt that is already leaving.\n\nSave this for the next time churn prevent
+ ion comes up.\n\n#Churn #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-7@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270105T120000
+DTEND:20270105T121500
+SUMMARY:X: Three steps: customer onboarding
+DESCRIPTION:Customer onboarding\, the short version:\n\n1. Write down the 
+ one action that proves an account is getting value\n2. Remove every setup
+  step that does not lead to that action\n3. Assign a named owner to each 
+ new account for the first 30 days
+END:VEVENT
+BEGIN:VEVENT
+UID:example-8@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270106T120000
+DTEND:20270106T121500
+SUMMARY:X: Result: repeat use in week two
+DESCRIPTION:Repeat use in week two: from [before] to [after].\n\nWhat made
+  the difference was one change: [the change\, in a few words].
+END:VEVENT
+BEGIN:VEVENT
+UID:example-9@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270107T083000
+DTEND:20270107T084500
+SUMMARY:LinkedIn: Case study: SaaS pricing
+DESCRIPTION:[Type of client] came to us with a familiar problem: every dea
+ l ends in a custom discount.\n\nWhat it was costing them: your best custo
+ mers quietly subsidise your worst-fit ones.\n\nWhat we changed together:\
+ n1. Interview five recent buyers about what they compared you with\n2. Ch
+ oose one value metric customers already track\n3. Cut your plans to three
+ \n\nThe result: average discount per deal went from [before] to [after] i
+ n [time period].\n\nWhat we would do differently: [one honest sentence].\
+ n\nWant a second pair of eyes on it? Book a short call: [booking link]\n\
+ n#Pricing #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-10@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270107T120000
+DTEND:20270107T121500
+SUMMARY:X: Myth: customers leave because of price
+DESCRIPTION:Myth: customers leave because of price.\n\nFact: price is the 
+ reason people give when they never built a habit.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-11@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270108T083000
+DTEND:20270108T084500
+SUMMARY:LinkedIn: Myth: a longer handoff document fixes the handoff
+DESCRIPTION:“A longer handoff document fixes the handoff.”\n\nIt sound
+ s right. It usually is not.\n\nWhat holds up in practice: three questions
+  answered out loud beat a ten-page document.\n\nThe myth survives because
+  it is easy to act on. The real fix is quieter and starts here:\n\n→ As
+ k sales why the customer bought now\n→ Ask what was promised\, in the e
+ xact words used\n→ Ask who inside the account could block the rollout\n
+ \nYou will see the difference in days from signature to kickoff.\n\nWhat 
+ do your customers have to explain twice?\n\n#SalesToCSHandoff #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-12@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270108T120000
+DTEND:20270108T121500
+SUMMARY:X: Metric: average discount per deal
+DESCRIPTION:If you track one number for SaaS pricing\, make it average dis
+ count per deal.\n\nIt shows whether buyers understand the value before th
+ ey negotiate.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-13@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270111T083000
+DTEND:20270111T084500
+SUMMARY:LinkedIn: Why customer onboarding goes wrong
+DESCRIPTION:New accounts go quiet a few weeks after kickoff.\n\nIt looks h
+ armless at first. Then the renewal is lost months before anyone sees it o
+ n a dashboard.\n\nThe usual advice is that more onboarding emails lead to
+  better activation.\n\nWhat works better is simpler: one finished workflo
+ w teaches a customer more than ten emails.\n\nStart small this week:\n→
+  Write down the one action that proves an account is getting value\n→ R
+ emove every setup step that does not lead to that action\n\nKnow someone 
+ dealing with this? Pass it on.\n\n#Onboarding #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-14@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270111T120000
+DTEND:20270111T121500
+SUMMARY:X: Thread: a self-check on the handoff from sales to customer succ
+ ess
+DESCRIPTION:1/9 Customers have to repeat everything they told sales.\n\n2/
+ 9 A quick self-check on the handoff from sales to customer success. Count
+  the ones you already do.\n\n3/9 ☐ Ask sales why the customer bought no
+ w\n\n4/9 ☐ Ask what was promised\, in the exact words used\n\n5/9 ☐ A
+ sk who inside the account could block the rollout\n\n6/9 ☐ Bring both t
+ eams to the kickoff call\n\n7/9 ☐ Repeat the goal back to the customer 
+ and get a yes\n\n8/9 All or nearly all: you are in good shape.\nAbout hal
+ f: pick the next empty box.\nNone or one: start at the top this week.\n\n
+ 9/9 If this sounds familiar\, send us a message and tell us where you are
+  stuck.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-15@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270112T083000
+DTEND:20270112T084500
+SUMMARY:LinkedIn: Checklist: feature adoption
+DESCRIPTION:New features launch loudly and get used by almost nobody.\n\nA
+  quick self-check on feature adoption. Count the ones you already do:\n\n
+ ☐ Name the existing workflow the feature belongs to\n☐ Put the entry 
+ point inside that workflow\n☐ Release to ten accounts that asked for it
+ \n☐ Watch three of them use it without helping\n☐ Announce it widely 
+ only after they return to it in week two\n\nAll or nearly all: you are in
+  good shape.\nAbout half: pick the next empty box.\nNone or one: start at
+  the top this week.\n\nComment “FEATURE” and we will send you the che
+ cklist.\n\n#FeatureAdoption #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-16@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270112T120000
+DTEND:20270112T121500
+SUMMARY:X: Thread: customer onboarding step by step
+DESCRIPTION:1/9 Customer onboarding\, in 5 steps:\n\n2/9 First\, the idea 
+ behind it: one finished workflow teaches a customer more than ten emails.
+ \n\n3/9 Step 1: Write down the one action that proves an account is getti
+ ng value.\n\n4/9 Step 2: Remove every setup step that does not lead to th
+ at action.\n\n5/9 Step 3: Assign a named owner to each new account for th
+ e first 30 days.\n\n6/9 Step 4: Call any account that has not reached the
+  action by day 14.\n\n7/9 Step 5: Review the accounts that stalled every 
+ month and fix the most common reason.\n\n8/9 How to know it works: watch 
+ time to first value.\n\nIt moves weeks before retention does\, so there i
+ s still time to act.\n\n9/9 Save this for the next time customer onboardi
+ ng comes up.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-17@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270113T120000
+DTEND:20270113T121500
+SUMMARY:X: Thread: case study on feature adoption
+DESCRIPTION:1/8 [Type of client] came to us with a familiar problem: new f
+ eatures launch loudly and get used by almost nobody.\n\n2/8 What it was c
+ osting them: the roadmap fills up with things customers asked for and the
+ n ignored.\n\n3/8 Change 1: Name the existing workflow the feature belong
+ s to.\n\n4/8 Change 2: Put the entry point inside that workflow.\n\n5/8 C
+ hange 3: Release to ten accounts that asked for it.\n\n6/8 The result: re
+ peat use in week two went from [before] to [after] in [time period].\n\n7
+ /8 What we would do differently: [one honest sentence].\n\n8/8 If this so
+ unds familiar\, send us a message and tell us where you are stuck.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-18@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270114T083000
+DTEND:20270114T084500
+SUMMARY:LinkedIn: A 5-week plan for churn prevention
+DESCRIPTION:Cancellations feel like a surprise every quarter.\n\nYou can w
+ ork on this without a big project. One change a week is enough:\n\nWeek 1
+ : List your last ten cancellations and the last useful thing each account
+  did\nWeek 2: Find the behaviour that dropped first\nWeek 3: Set an alert
+  on that behaviour\, not on login counts\nWeek 4: Reach out with help\, n
+ ot a discount\nWeek 5: Record the real reason next to the stated reason\n
+ \nOne rule: do not start the next change until the last one has become a 
+ habit.\n\nWrite down weekly active teams per account before you begin\, s
+ o you can see what moved.\n\nWhat would you add?\n\n#Churn #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-19@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270114T120000
+DTEND:20270114T121500
+SUMMARY:X: In one line: churn prevention
+DESCRIPTION:Price is the reason people give when they never built a habit.
+ \n\nWhere to start: list your last ten cancellations and the last useful 
+ thing each account did.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-20@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270115T083000
+DTEND:20270115T084500
+SUMMARY:LinkedIn: Before and after: SaaS pricing
+DESCRIPTION:[Type of client] came to us with a familiar problem: every dea
+ l ends in a custom discount.\n\nBefore: your best customers quietly subsi
+ dise your worst-fit ones.\n\nAfter: [what a normal week looks like for th
+ em now].\n\nThe bridge was a handful of habits:\n→ Interview five recen
+ t buyers about what they compared you with\n→ Choose one value metric c
+ ustomers already track\n→ Cut your plans to three\n\nThe first thing to
+  move was average discount per deal: [before] to [after].\n\nIf this soun
+ ds familiar\, send us a message and tell us where you are stuck.\n\n#Pric
+ ing #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-21@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270115T120000
+DTEND:20270115T121500
+SUMMARY:X: Three steps: SaaS pricing
+DESCRIPTION:SaaS pricing\, the short version:\n\n1. Interview five recent 
+ buyers about what they compared you with\n2. Choose one value metric cust
+ omers already track\n3. Cut your plans to three
+END:VEVENT
+BEGIN:VEVENT
+UID:example-22@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270118T083000
+DTEND:20270118T084500
+SUMMARY:LinkedIn: The one number for the handoff from sales to customer su
+ ccess
+DESCRIPTION:If you track one number for the handoff from sales to customer
+  success\, make it days from signature to kickoff.\n\nThe reason: momentu
+ m fades quickly once the contract is signed.\n\nYou do not need a new too
+ l to start:\n\n→ Write down today's figure\, even if it is a rough one\
+ n→ Check it on the same day every week\n→ Note what changed when it m
+ oves\n\nThe trap is reaching for the usual fix. People assume that a long
+ er handoff document fixes the handoff. In practice\, three questions answ
+ ered out loud beat a ten-page document.\n\nWhat do your customers have to
+  explain twice?\n\n#SalesToCSHandoff #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-23@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270118T120000
+DTEND:20270118T121500
+SUMMARY:X: What do your customers have to explain twice?
+DESCRIPTION:What do your customers have to explain twice?\n\nOur view: thr
+ ee questions answered out loud beat a ten-page document.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-24@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270119T083000
+DTEND:20270119T084500
+SUMMARY:LinkedIn: Playbook: customer onboarding
+DESCRIPTION:Customer onboarding\, in 5 steps:\n\n1. Write down the one act
+ ion that proves an account is getting value\n2. Remove every setup step t
+ hat does not lead to that action\n3. Assign a named owner to each new acc
+ ount for the first 30 days\n4. Call any account that has not reached the 
+ action by day 14\n5. Review the accounts that stalled every month and fix
+  the most common reason\n\nWhy this order works: one finished workflow te
+ aches a customer more than ten emails.\n\nThe number to watch is time to 
+ first value\, because it moves weeks before retention does\, so there is 
+ still time to act.\n\nSave this for the next time customer onboarding com
+ es up.\n\n#Onboarding #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-25@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270119T120000
+DTEND:20270119T121500
+SUMMARY:X: Metric: time to first value
+DESCRIPTION:If you track one number for customer onboarding\, make it time
+  to first value.\n\nIt moves weeks before retention does\, so there is st
+ ill time to act.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-26@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270120T120000
+DTEND:20270120T121500
+SUMMARY:X: Result: weekly active teams per account
+DESCRIPTION:Weekly active teams per account: from [before] to [after].\n\n
+ What made the difference was one change: [the change\, in a few words].
+END:VEVENT
+BEGIN:VEVENT
+UID:example-27@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270121T083000
+DTEND:20270121T084500
+SUMMARY:LinkedIn: Which feature did you ship last year that nobody uses?
+DESCRIPTION:Which feature did you ship last year that nobody uses?\n\nWe a
+ sk because the same thing keeps coming up: new features launch loudly and
+  get used by almost nobody.\n\nOur view: most features fail because they 
+ sit outside the job the user came to do.\n\n[Add one short example from y
+ our own work.]\n\nWhere do you disagree?\n\n#FeatureAdoption #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-28@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270121T120000
+DTEND:20270121T121500
+SUMMARY:X: Thread: feature adoption step by step
+DESCRIPTION:1/9 Feature adoption\, in 5 steps:\n\n2/9 First\, the idea beh
+ ind it: most features fail because they sit outside the job the user came
+  to do.\n\n3/9 Step 1: Name the existing workflow the feature belongs to.
+ \n\n4/9 Step 2: Put the entry point inside that workflow.\n\n5/9 Step 3: 
+ Release to ten accounts that asked for it.\n\n6/9 Step 4: Watch three of 
+ them use it without helping.\n\n7/9 Step 5: Announce it widely only after
+  they return to it in week two.\n\n8/9 How to know it works: watch repeat
+  use in week two.\n\nTrying a feature once is curiosity\, using it again 
+ is adoption.\n\n9/9 Save this for the next time feature adoption comes up
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:example-29@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270122T083000
+DTEND:20270122T084500
+SUMMARY:LinkedIn: Why churn prevention goes wrong
+DESCRIPTION:Cancellations feel like a surprise every quarter.\n\nIt looks 
+ harmless at first. Then the team spends its energy on save calls instead 
+ of the cause.\n\nThe usual advice is that customers leave because of pric
+ e.\n\nWhat works better is simpler: price is the reason people give when 
+ they never built a habit.\n\nStart small this week:\n→ List your last t
+ en cancellations and the last useful thing each account did\n→ Find the
+  behaviour that dropped first\n\nKnow someone dealing with this? Pass it 
+ on.\n\n#Churn #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-30@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270122T120000
+DTEND:20270122T121500
+SUMMARY:X: In one line: SaaS pricing
+DESCRIPTION:A clear limit people outgrow does more than a low price.\n\nWh
+ ere to start: interview five recent buyers about what they compared you w
+ ith.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-31@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270125T083000
+DTEND:20270125T084500
+SUMMARY:LinkedIn: Case study: the handoff from sales to customer success
+DESCRIPTION:[Type of client] came to us with a familiar problem: customers
+  have to repeat everything they told sales.\n\nWhat it was costing them: 
+ trust drops in the first week\, when it is hardest to win back.\n\nWhat w
+ e changed together:\n1. Ask sales why the customer bought now\n2. Ask wha
+ t was promised\, in the exact words used\n3. Ask who inside the account c
+ ould block the rollout\n\nThe result: days from signature to kickoff went
+  from [before] to [after] in [time period].\n\nWhat we would do different
+ ly: [one honest sentence].\n\nWant a second pair of eyes on it? Book a sh
+ ort call: [booking link]\n\n#SalesToCSHandoff #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-32@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270125T120000
+DTEND:20270125T121500
+SUMMARY:X: Ask your vendor about days from signature to kickoff
+DESCRIPTION:Buying help with the handoff from sales to customer success? A
+ sk one question first:\n\n“Will this change days from signature to kick
+ off\, or only report on it?”\n\nA good vendor will not need long to ans
+ wer.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-33@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270126T083000
+DTEND:20270126T084500
+SUMMARY:LinkedIn: A 5-week plan for SaaS pricing
+DESCRIPTION:Every deal ends in a custom discount.\n\nYou can work on this 
+ without a big project. One change a week is enough:\n\nWeek 1: Interview 
+ five recent buyers about what they compared you with\nWeek 2: Choose one 
+ value metric customers already track\nWeek 3: Cut your plans to three\nWe
+ ek 4: Write down who may approve a discount and why\nWeek 5: Review win r
+ ates by plan after 90 days\n\nOne rule: do not start the next change unti
+ l the last one has become a habit.\n\nWrite down average discount per dea
+ l before you begin\, so you can see what moved.\n\nWhat would you add?\n\
+ n#Pricing #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-34@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270126T120000
+DTEND:20270126T121500
+SUMMARY:X: Thread: the myth about customer onboarding
+DESCRIPTION:1/6 “More onboarding emails lead to better activation.”\n\
+ nIt sounds right. It usually is not.\n\n2/6 What people see: new accounts
+  go quiet a few weeks after kickoff.\n\n3/6 What it leads to: the renewal
+  is lost months before anyone sees it on a dashboard.\n\n4/6 What is goin
+ g on underneath: one finished workflow teaches a customer more than ten e
+ mails.\n\n5/6 So start here instead:\n\n1. Write down the one action that
+  proves an account is getting value\n2. Remove every setup step that does
+  not lead to that action\n\n6/6 How do you know a new account is going to
+  stick?
+END:VEVENT
+BEGIN:VEVENT
+UID:example-35@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270127T120000
+DTEND:20270127T121500
+SUMMARY:X: Thread: case study on churn prevention
+DESCRIPTION:1/8 [Type of client] came to us with a familiar problem: cance
+ llations feel like a surprise every quarter.\n\n2/8 What it was costing t
+ hem: the team spends its energy on save calls instead of the cause.\n\n3/
+ 8 Change 1: List your last ten cancellations and the last useful thing ea
+ ch account did.\n\n4/8 Change 2: Find the behaviour that dropped first.\n
+ \n5/8 Change 3: Set an alert on that behaviour\, not on login counts.\n\n
+ 6/8 The result: weekly active teams per account went from [before] to [af
+ ter] in [time period].\n\n7/8 What we would do differently: [one honest s
+ entence].\n\n8/8 If this sounds familiar\, send us a message and tell us 
+ where you are stuck.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-36@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270128T083000
+DTEND:20270128T084500
+SUMMARY:LinkedIn: The one number for customer onboarding
+DESCRIPTION:If you track one number for customer onboarding\, make it time
+  to first value.\n\nThe reason: it moves weeks before retention does\, so
+  there is still time to act.\n\nYou do not need a new tool to start:\n\n
+ → Write down today's figure\, even if it is a rough one\n→ Check it o
+ n the same day every week\n→ Note what changed when it moves\n\nThe tra
+ p is reaching for the usual fix. People assume that more onboarding email
+ s lead to better activation. In practice\, one finished workflow teaches 
+ a customer more than ten emails.\n\nHow do you know a new account is goin
+ g to stick?\n\n#Onboarding #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-37@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270128T120000
+DTEND:20270128T121500
+SUMMARY:X: Three steps: feature adoption
+DESCRIPTION:Feature adoption\, the short version:\n\n1. Name the existing 
+ workflow the feature belongs to\n2. Put the entry point inside that workf
+ low\n3. Release to ten accounts that asked for it
+END:VEVENT
+BEGIN:VEVENT
+UID:example-38@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270129T083000
+DTEND:20270129T084500
+SUMMARY:LinkedIn: Free resource: feature adoption
+DESCRIPTION:The hidden cost of ignoring feature adoption: the roadmap fill
+ s up with things customers asked for and then ignored.\n\nWe made a one-p
+ age checklist for heads of customer success who want to fix this.\n\nInsi
+ de:\n→ Name the existing workflow the feature belongs to\n→ Put the e
+ ntry point inside that workflow\n→ Release to ten accounts that asked f
+ or it\n\nIt is for you if new features launch loudly and get used by almo
+ st nobody.\n\nIt is not for you if [who should skip it].\n\nComment “FE
+ ATURE” and we will send you the checklist.\n\n#FeatureAdoption #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-39@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270129T120000
+DTEND:20270129T121500
+SUMMARY:X: Metric: days from signature to kickoff
+DESCRIPTION:If you track one number for the handoff from sales to customer
+  success\, make it days from signature to kickoff.\n\nMomentum fades quic
+ kly once the contract is signed.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-40@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270201T083000
+DTEND:20270201T084500
+SUMMARY:LinkedIn: Myth: customers leave because of price
+DESCRIPTION:“Customers leave because of price.”\n\nIt sounds right. It
+  usually is not.\n\nWhat holds up in practice: price is the reason people
+  give when they never built a habit.\n\nThe myth survives because it is e
+ asy to act on. The real fix is quieter and starts here:\n\n→ List your 
+ last ten cancellations and the last useful thing each account did\n→ Fi
+ nd the behaviour that dropped first\n→ Set an alert on that behaviour\,
+  not on login counts\n\nYou will see the difference in weekly active team
+ s per account.\n\nWhat was the earliest sign in your last cancellation?\n
+ \n#Churn #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-41@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270201T120000
+DTEND:20270201T121500
+SUMMARY:X: In one line: customer onboarding
+DESCRIPTION:One finished workflow teaches a customer more than ten emails.
+ \n\nWhere to start: write down the one action that proves an account is g
+ etting value.
+END:VEVENT
+BEGIN:VEVENT
+UID:example-42@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270202T083000
+DTEND:20270202T084500
+SUMMARY:LinkedIn: Before and after: the handoff from sales to customer suc
+ cess
+DESCRIPTION:[Type of client] came to us with a familiar problem: customers
+  have to repeat everything they told sales.\n\nBefore: trust drops in the
+  first week\, when it is hardest to win back.\n\nAfter: [what a normal we
+ ek looks like for them now].\n\nThe bridge was a handful of habits:\n→ 
+ Ask sales why the customer bought now\n→ Ask what was promised\, in the
+  exact words used\n→ Ask who inside the account could block the rollout
+ \n\nThe first thing to move was days from signature to kickoff: [before] 
+ to [after].\n\nIf this sounds familiar\, send us a message and tell us wh
+ ere you are stuck.\n\n#SalesToCSHandoff #B2BSaaS
+END:VEVENT
+BEGIN:VEVENT
+UID:example-43@b2b-content-os
+DTSTAMP:20270104T080000Z
+DTSTART:20270202T120000
+DTEND:20270202T121500
+SUMMARY:X: Thread: SaaS pricing step by step
+DESCRIPTION:1/9 SaaS pricing\, in 5 steps:\n\n2/9 First\, the idea behind 
+ it: a clear limit people outgrow does more than a low price.\n\n3/9 Step 
+ 1: Interview five recent buyers about what they compared you with.\n\n4/9
+  Step 2: Choose one value metric customers already track.\n\n5/9 Step 3: 
+ Cut your plans to three.\n\n6/9 Step 4: Write down who may approve a disc
+ ount and why.\n\n7/9 Step 5: Review win rates by plan after 90 days.\n\n8
+ /9 How to know it works: watch average discount per deal.\n\nIt shows whe
+ ther buyers understand the value before they negotiate.\n\n9/9 Save this 
+ for the next time SaaS pricing comes up.
+END:VEVENT
+END:VCALENDAR

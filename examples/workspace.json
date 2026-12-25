@@ -1,0 +1,1034 @@
+{
+  "version": 1,
+  "demo": true,
+  "profile": {
+    "company": "Millrace",
+    "industryId": "saas",
+    "offer": "onboarding analytics software",
+    "audienceRole": "heads of customer success",
+    "audienceCompany": "B2B SaaS companies with 20 to 200 people",
+    "outcome": "spot stalled accounts before they turn into cancellations",
+    "differentiator": "Millrace watches what customers finish, not how often they log in",
+    "goals": [
+      "leads",
+      "authority"
+    ],
+    "positioning": "specialist"
+  },
+  "voice": {
+    "traits": [
+      "Calm",
+      "Precise",
+      "Generous"
+    ],
+    "formality": 50,
+    "energy": 40,
+    "directness": 65,
+    "pronoun": "we",
+    "emoji": "none",
+    "maxHashtags": 2,
+    "vocabulary": [
+      {
+        "avoid": "leverage",
+        "use": "use"
+      },
+      {
+        "avoid": "utilize",
+        "use": "use"
+      },
+      {
+        "avoid": "users",
+        "use": "customers"
+      }
+    ],
+    "banned": [
+      "game-changer",
+      "synergy",
+      "revolutionary",
+      "cutting-edge"
+    ],
+    "principles": [
+      "Teach before you sell.",
+      "Use one concrete example instead of three adjectives.",
+      "Never publish a number you cannot back up."
+    ]
+  },
+  "strategy": {
+    "seed": 7,
+    "statement": "For heads of customer success at B2B SaaS companies with 20 to 200 people, Millrace provides onboarding analytics software to help them spot stalled accounts before they turn into cancellations. Unlike the usual options, Millrace watches what customers finish, not how often they log in.",
+    "pillars": [
+      {
+        "id": "education",
+        "kind": "education",
+        "name": "Explain the problem",
+        "purpose": "Help heads of customer success understand what is going wrong and why it matters.",
+        "share": 30,
+        "topicIds": [
+          "saas.adoption",
+          "saas.churn",
+          "saas.pricing",
+          "saas.handoff",
+          "saas.onboarding"
+        ],
+        "ideas": [
+          {
+            "topicId": "saas.adoption",
+            "text": "Why new features launch loudly and get used by almost nobody"
+          },
+          {
+            "topicId": "saas.churn",
+            "text": "Why cancellations feel like a surprise every quarter"
+          },
+          {
+            "topicId": "saas.pricing",
+            "text": "Why every deal ends in a custom discount"
+          }
+        ]
+      },
+      {
+        "id": "playbook",
+        "kind": "playbook",
+        "name": "Share the playbook",
+        "purpose": "Give away the steps. People hire those who have already helped them.",
+        "share": 25,
+        "topicIds": [
+          "saas.handoff",
+          "saas.onboarding",
+          "saas.adoption",
+          "saas.churn",
+          "saas.pricing"
+        ],
+        "ideas": [
+          {
+            "topicId": "saas.handoff",
+            "text": "The handoff from sales to customer success in 5 steps"
+          },
+          {
+            "topicId": "saas.onboarding",
+            "text": "Customer onboarding in 5 steps"
+          },
+          {
+            "topicId": "saas.adoption",
+            "text": "Feature adoption in 5 steps"
+          }
+        ]
+      },
+      {
+        "id": "proof",
+        "kind": "proof",
+        "name": "Show the evidence",
+        "purpose": "Use real client work to show that Millrace can deliver.",
+        "share": 20,
+        "topicIds": [
+          "saas.churn",
+          "saas.adoption",
+          "saas.onboarding",
+          "saas.handoff",
+          "saas.pricing"
+        ],
+        "ideas": [
+          {
+            "topicId": "saas.churn",
+            "text": "A client story about churn prevention"
+          },
+          {
+            "topicId": "saas.adoption",
+            "text": "A client story about feature adoption"
+          },
+          {
+            "topicId": "saas.onboarding",
+            "text": "A client story about customer onboarding"
+          }
+        ]
+      },
+      {
+        "id": "opinion",
+        "kind": "opinion",
+        "name": "Take a position",
+        "purpose": "Say what you believe and challenge advice that does not hold up.",
+        "share": 15,
+        "topicIds": [
+          "saas.churn",
+          "saas.handoff",
+          "saas.onboarding",
+          "saas.pricing",
+          "saas.adoption"
+        ],
+        "ideas": [
+          {
+            "topicId": "saas.churn",
+            "text": "Myth: customers leave because of price"
+          },
+          {
+            "topicId": "saas.handoff",
+            "text": "Myth: a longer handoff document fixes the handoff"
+          },
+          {
+            "topicId": "saas.onboarding",
+            "text": "Myth: more onboarding emails lead to better activation"
+          }
+        ]
+      },
+      {
+        "id": "offer",
+        "kind": "offer",
+        "name": "Invite the next step",
+        "purpose": "Turn interest into a conversation with a useful, low-pressure offer.",
+        "share": 10,
+        "topicIds": [
+          "saas.adoption",
+          "saas.handoff",
+          "saas.onboarding",
+          "saas.pricing",
+          "saas.churn"
+        ],
+        "ideas": [
+          {
+            "topicId": "saas.adoption",
+            "text": "Self-check: feature adoption"
+          },
+          {
+            "topicId": "saas.handoff",
+            "text": "Self-check: the handoff from sales to customer success"
+          },
+          {
+            "topicId": "saas.onboarding",
+            "text": "Self-check: customer onboarding"
+          }
+        ]
+      }
+    ],
+    "angles": [
+      {
+        "id": "position",
+        "name": "Depth over breadth",
+        "message": "Millrace does one thing: it helps heads of customer success spot stalled accounts before they turn into cancellations.",
+        "useWhen": "You are compared with a generalist."
+      },
+      {
+        "id": "cost",
+        "name": "Cost of waiting",
+        "message": "When every deal ends in a custom discount, your best customers quietly subsidise your worst-fit ones.",
+        "useWhen": "Readers know the problem but do not treat it as urgent."
+      },
+      {
+        "id": "first-step",
+        "name": "Smallest first step",
+        "message": "You do not need a project to improve churn prevention. List your last ten cancellations and the last useful thing each account did.",
+        "useWhen": "Readers feel overwhelmed."
+      },
+      {
+        "id": "measure",
+        "name": "A number to own",
+        "message": "Watch days from signature to kickoff: momentum fades quickly once the contract is signed.",
+        "useWhen": "You are talking to someone with a target."
+      },
+      {
+        "id": "difference",
+        "name": "What makes you different",
+        "message": "Millrace watches what customers finish, not how often they log in.",
+        "useWhen": "Readers are already comparing options."
+      }
+    ],
+    "cadence": {
+      "linkedin": 4,
+      "x": 5
+    },
+    "stageMix": {
+      "awareness": 48,
+      "consideration": 35,
+      "decision": 17
+    },
+    "metrics": [
+      "Conversations started with people who fit your customer profile",
+      "Calls booked that mention a post",
+      "Comments from people in your target role",
+      "Invitations to speak, write or join a podcast"
+    ]
+  },
+  "customTopics": [],
+  "items": [
+    {
+      "platform": "linkedin",
+      "title": "What we got wrong about customer onboarding",
+      "templateId": "li-mistake",
+      "pillarKind": "story",
+      "topicId": "saas.onboarding",
+      "stage": "awareness",
+      "parts": [
+        "We got customer onboarding wrong before we got it right.\n\nOur first version had 14 emails, a welcome video and a certificate. Customers opened the emails. Then they went quiet.\n\nIn March, one of them told us on a call: “I know everything your product can do. I still haven't done anything with it.”\n\nThat sentence cost us a sprint and saved us a year.\n\nWe deleted 11 of the 14 emails. Now we ask every new account to finish one thing in the first week. They find a single customer who is about to stall.\n\nOne finished workflow taught people more than all our emails did.\n\nWhat is the one thing you want a new account to finish?\n\n#Onboarding #B2BSaaS"
+      ],
+      "id": "example-1",
+      "status": "published",
+      "date": "2026-12-30",
+      "time": "08:30",
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "platform": "x",
+      "title": "Thread: customer onboarding step by step",
+      "templateId": "x-thread-playbook",
+      "pillarKind": "playbook",
+      "topicId": "saas.onboarding",
+      "stage": "consideration",
+      "parts": [
+        "Most onboarding plans list everything a customer could do.\n\nA good one names the single thing they must do.\n\nHere is how we find it:",
+        "Pull up ten customers who renewed twice.\n\nWrite down what each of them had finished by day 14. Ignore logins. Look for completed work.",
+        "Do the same for ten who cancelled.\n\nThe action that appears in the first list and is missing from the second is your candidate.",
+        "Now remove every setup step that does not lead there.\n\nThis is the uncomfortable part. Somebody on your team built those steps.",
+        "Give each new account a named owner and one check on day 14: finished or not?\n\nIf not, call. An email will not do it.",
+        "Track one number: time to first value.\n\nIt moves weeks before retention does, so you still have time to act.\n\nWhat is the action in your product?"
+      ],
+      "id": "example-2",
+      "status": "published",
+      "date": "2027-01-01",
+      "time": "12:00",
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "platform": "linkedin",
+      "title": "Case study: churn prevention",
+      "templateId": "li-case",
+      "pillarKind": "proof",
+      "topicId": "saas.churn",
+      "stage": "decision",
+      "parts": [
+        "A payroll software company came to us with a familiar problem: cancellations felt like a surprise every quarter.\n\nThey already had a health score. It was green for nine of the last ten accounts that left.\n\nThe score counted logins. One keen person logging in every day kept it green while the rest of the team had moved on.\n\nWhat we changed together:\n1. Listed the last useful thing each lost account had done\n2. Found what dropped first: the number of teams running payroll reports\n3. Set an alert on that number and gave it an owner\n\nTwo quarters later, they hear about trouble about seven weeks before renewal instead of on the day.\n\nWhat we would do differently: involve the support team from the start. They knew which accounts were unhappy long before the data did.\n\nIf this sounds familiar, send us a message and tell us where you are stuck.\n\n#Churn #B2BSaaS"
+      ],
+      "id": "example-3",
+      "status": "draft",
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-4",
+      "platform": "linkedin",
+      "title": "The one number for feature adoption",
+      "parts": [
+        "If you track one number for feature adoption, make it repeat use in week two.\n\nThe reason: trying a feature once is curiosity, using it again is adoption.\n\nYou do not need a new tool to start:\n\n→ Write down today's figure, even if it is a rough one\n→ Check it on the same day every week\n→ Note what changed when it moves\n\nThe trap is reaching for the usual fix. People assume that low adoption means you need a better announcement. In practice, most features fail because they sit outside the job the user came to do.\n\nWhich feature did you ship last year that nobody uses?\n\n#FeatureAdoption #B2BSaaS"
+      ],
+      "templateId": "li-metric",
+      "pillarKind": "education",
+      "topicId": "saas.adoption",
+      "stage": "awareness",
+      "status": "ready",
+      "date": "2027-01-04",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-5",
+      "platform": "x",
+      "title": "In one line: the handoff from sales to customer success",
+      "parts": [
+        "Three questions answered out loud beat a ten-page document.\n\nWhere to start: ask sales why the customer bought now."
+      ],
+      "templateId": "x-oneliner",
+      "pillarKind": "education",
+      "topicId": "saas.handoff",
+      "stage": "awareness",
+      "status": "ready",
+      "date": "2027-01-04",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-6",
+      "platform": "linkedin",
+      "title": "Playbook: churn prevention",
+      "parts": [
+        "Churn prevention, in 5 steps:\n\n1. List your last ten cancellations and the last useful thing each account did\n2. Find the behaviour that dropped first\n3. Set an alert on that behaviour, not on login counts\n4. Reach out with help, not a discount\n5. Record the real reason next to the stated reason\n\nWhy this order works: price is the reason people give when they never built a habit.\n\nThe number to watch is weekly active teams per account, because one enthusiastic user can hide an account that is already leaving.\n\nSave this for the next time churn prevention comes up.\n\n#Churn #B2BSaaS"
+      ],
+      "templateId": "li-playbook",
+      "pillarKind": "playbook",
+      "topicId": "saas.churn",
+      "stage": "consideration",
+      "status": "ready",
+      "date": "2027-01-05",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-7",
+      "platform": "x",
+      "title": "Three steps: customer onboarding",
+      "parts": [
+        "Customer onboarding, the short version:\n\n1. Write down the one action that proves an account is getting value\n2. Remove every setup step that does not lead to that action\n3. Assign a named owner to each new account for the first 30 days"
+      ],
+      "templateId": "x-list",
+      "pillarKind": "playbook",
+      "topicId": "saas.onboarding",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-01-05",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-8",
+      "platform": "x",
+      "title": "Result: repeat use in week two",
+      "parts": [
+        "Repeat use in week two: from [before] to [after].\n\nWhat made the difference was one change: [the change, in a few words]."
+      ],
+      "templateId": "x-proof",
+      "pillarKind": "proof",
+      "topicId": "saas.adoption",
+      "stage": "decision",
+      "status": "draft",
+      "date": "2027-01-06",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-9",
+      "platform": "linkedin",
+      "title": "Case study: SaaS pricing",
+      "parts": [
+        "[Type of client] came to us with a familiar problem: every deal ends in a custom discount.\n\nWhat it was costing them: your best customers quietly subsidise your worst-fit ones.\n\nWhat we changed together:\n1. Interview five recent buyers about what they compared you with\n2. Choose one value metric customers already track\n3. Cut your plans to three\n\nThe result: average discount per deal went from [before] to [after] in [time period].\n\nWhat we would do differently: [one honest sentence].\n\nWant a second pair of eyes on it? Book a short call: [booking link]\n\n#Pricing #B2BSaaS"
+      ],
+      "templateId": "li-case",
+      "pillarKind": "proof",
+      "topicId": "saas.pricing",
+      "stage": "decision",
+      "status": "draft",
+      "date": "2027-01-07",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-10",
+      "platform": "x",
+      "title": "Myth: customers leave because of price",
+      "parts": [
+        "Myth: customers leave because of price.\n\nFact: price is the reason people give when they never built a habit."
+      ],
+      "templateId": "x-myth",
+      "pillarKind": "opinion",
+      "topicId": "saas.churn",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-07",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-11",
+      "platform": "linkedin",
+      "title": "Myth: a longer handoff document fixes the handoff",
+      "parts": [
+        "“A longer handoff document fixes the handoff.”\n\nIt sounds right. It usually is not.\n\nWhat holds up in practice: three questions answered out loud beat a ten-page document.\n\nThe myth survives because it is easy to act on. The real fix is quieter and starts here:\n\n→ Ask sales why the customer bought now\n→ Ask what was promised, in the exact words used\n→ Ask who inside the account could block the rollout\n\nYou will see the difference in days from signature to kickoff.\n\nWhat do your customers have to explain twice?\n\n#SalesToCSHandoff #B2BSaaS"
+      ],
+      "templateId": "li-myth",
+      "pillarKind": "opinion",
+      "topicId": "saas.handoff",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-08",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-12",
+      "platform": "x",
+      "title": "Metric: average discount per deal",
+      "parts": [
+        "If you track one number for SaaS pricing, make it average discount per deal.\n\nIt shows whether buyers understand the value before they negotiate."
+      ],
+      "templateId": "x-metric",
+      "pillarKind": "education",
+      "topicId": "saas.pricing",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-08",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-13",
+      "platform": "linkedin",
+      "title": "Why customer onboarding goes wrong",
+      "parts": [
+        "New accounts go quiet a few weeks after kickoff.\n\nIt looks harmless at first. Then the renewal is lost months before anyone sees it on a dashboard.\n\nThe usual advice is that more onboarding emails lead to better activation.\n\nWhat works better is simpler: one finished workflow teaches a customer more than ten emails.\n\nStart small this week:\n→ Write down the one action that proves an account is getting value\n→ Remove every setup step that does not lead to that action\n\nKnow someone dealing with this? Pass it on.\n\n#Onboarding #B2BSaaS"
+      ],
+      "templateId": "li-pas",
+      "pillarKind": "education",
+      "topicId": "saas.onboarding",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-11",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-14",
+      "platform": "x",
+      "title": "Thread: a self-check on the handoff from sales to customer success",
+      "parts": [
+        "Customers have to repeat everything they told sales.",
+        "A quick self-check on the handoff from sales to customer success. Count the ones you already do.",
+        "☐ Ask sales why the customer bought now",
+        "☐ Ask what was promised, in the exact words used",
+        "☐ Ask who inside the account could block the rollout",
+        "☐ Bring both teams to the kickoff call",
+        "☐ Repeat the goal back to the customer and get a yes",
+        "All or nearly all: you are in good shape.\nAbout half: pick the next empty box.\nNone or one: start at the top this week.",
+        "If this sounds familiar, send us a message and tell us where you are stuck."
+      ],
+      "templateId": "x-thread-checklist",
+      "pillarKind": "offer",
+      "topicId": "saas.handoff",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-01-11",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-15",
+      "platform": "linkedin",
+      "title": "Checklist: feature adoption",
+      "parts": [
+        "New features launch loudly and get used by almost nobody.\n\nA quick self-check on feature adoption. Count the ones you already do:\n\n☐ Name the existing workflow the feature belongs to\n☐ Put the entry point inside that workflow\n☐ Release to ten accounts that asked for it\n☐ Watch three of them use it without helping\n☐ Announce it widely only after they return to it in week two\n\nAll or nearly all: you are in good shape.\nAbout half: pick the next empty box.\nNone or one: start at the top this week.\n\nComment “FEATURE” and we will send you the checklist.\n\n#FeatureAdoption #B2BSaaS"
+      ],
+      "templateId": "li-checklist",
+      "pillarKind": "offer",
+      "topicId": "saas.adoption",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-01-12",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-16",
+      "platform": "x",
+      "title": "Thread: customer onboarding step by step",
+      "parts": [
+        "Customer onboarding, in 5 steps:",
+        "First, the idea behind it: one finished workflow teaches a customer more than ten emails.",
+        "Step 1: Write down the one action that proves an account is getting value.",
+        "Step 2: Remove every setup step that does not lead to that action.",
+        "Step 3: Assign a named owner to each new account for the first 30 days.",
+        "Step 4: Call any account that has not reached the action by day 14.",
+        "Step 5: Review the accounts that stalled every month and fix the most common reason.",
+        "How to know it works: watch time to first value.\n\nIt moves weeks before retention does, so there is still time to act.",
+        "Save this for the next time customer onboarding comes up."
+      ],
+      "templateId": "x-thread-playbook",
+      "pillarKind": "playbook",
+      "topicId": "saas.onboarding",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-01-12",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-17",
+      "platform": "x",
+      "title": "Thread: case study on feature adoption",
+      "parts": [
+        "[Type of client] came to us with a familiar problem: new features launch loudly and get used by almost nobody.",
+        "What it was costing them: the roadmap fills up with things customers asked for and then ignored.",
+        "Change 1: Name the existing workflow the feature belongs to.",
+        "Change 2: Put the entry point inside that workflow.",
+        "Change 3: Release to ten accounts that asked for it.",
+        "The result: repeat use in week two went from [before] to [after] in [time period].",
+        "What we would do differently: [one honest sentence].",
+        "If this sounds familiar, send us a message and tell us where you are stuck."
+      ],
+      "templateId": "x-thread-case",
+      "pillarKind": "proof",
+      "topicId": "saas.adoption",
+      "stage": "decision",
+      "status": "draft",
+      "date": "2027-01-13",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-18",
+      "platform": "linkedin",
+      "title": "A 5-week plan for churn prevention",
+      "parts": [
+        "Cancellations feel like a surprise every quarter.\n\nYou can work on this without a big project. One change a week is enough:\n\nWeek 1: List your last ten cancellations and the last useful thing each account did\nWeek 2: Find the behaviour that dropped first\nWeek 3: Set an alert on that behaviour, not on login counts\nWeek 4: Reach out with help, not a discount\nWeek 5: Record the real reason next to the stated reason\n\nOne rule: do not start the next change until the last one has become a habit.\n\nWrite down weekly active teams per account before you begin, so you can see what moved.\n\nWhat would you add?\n\n#Churn #B2BSaaS"
+      ],
+      "templateId": "li-weeks",
+      "pillarKind": "playbook",
+      "topicId": "saas.churn",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-14",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-19",
+      "platform": "x",
+      "title": "In one line: churn prevention",
+      "parts": [
+        "Price is the reason people give when they never built a habit.\n\nWhere to start: list your last ten cancellations and the last useful thing each account did."
+      ],
+      "templateId": "x-oneliner",
+      "pillarKind": "education",
+      "topicId": "saas.churn",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-14",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-20",
+      "platform": "linkedin",
+      "title": "Before and after: SaaS pricing",
+      "parts": [
+        "[Type of client] came to us with a familiar problem: every deal ends in a custom discount.\n\nBefore: your best customers quietly subsidise your worst-fit ones.\n\nAfter: [what a normal week looks like for them now].\n\nThe bridge was a handful of habits:\n→ Interview five recent buyers about what they compared you with\n→ Choose one value metric customers already track\n→ Cut your plans to three\n\nThe first thing to move was average discount per deal: [before] to [after].\n\nIf this sounds familiar, send us a message and tell us where you are stuck.\n\n#Pricing #B2BSaaS"
+      ],
+      "templateId": "li-bridge",
+      "pillarKind": "proof",
+      "topicId": "saas.pricing",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-01-15",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-21",
+      "platform": "x",
+      "title": "Three steps: SaaS pricing",
+      "parts": [
+        "SaaS pricing, the short version:\n\n1. Interview five recent buyers about what they compared you with\n2. Choose one value metric customers already track\n3. Cut your plans to three"
+      ],
+      "templateId": "x-list",
+      "pillarKind": "playbook",
+      "topicId": "saas.pricing",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-01-15",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-22",
+      "platform": "linkedin",
+      "title": "The one number for the handoff from sales to customer success",
+      "parts": [
+        "If you track one number for the handoff from sales to customer success, make it days from signature to kickoff.\n\nThe reason: momentum fades quickly once the contract is signed.\n\nYou do not need a new tool to start:\n\n→ Write down today's figure, even if it is a rough one\n→ Check it on the same day every week\n→ Note what changed when it moves\n\nThe trap is reaching for the usual fix. People assume that a longer handoff document fixes the handoff. In practice, three questions answered out loud beat a ten-page document.\n\nWhat do your customers have to explain twice?\n\n#SalesToCSHandoff #B2BSaaS"
+      ],
+      "templateId": "li-metric",
+      "pillarKind": "education",
+      "topicId": "saas.handoff",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-18",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-23",
+      "platform": "x",
+      "title": "What do your customers have to explain twice?",
+      "parts": [
+        "What do your customers have to explain twice?\n\nOur view: three questions answered out loud beat a ten-page document."
+      ],
+      "templateId": "x-question",
+      "pillarKind": "opinion",
+      "topicId": "saas.handoff",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-18",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-24",
+      "platform": "linkedin",
+      "title": "Playbook: customer onboarding",
+      "parts": [
+        "Customer onboarding, in 5 steps:\n\n1. Write down the one action that proves an account is getting value\n2. Remove every setup step that does not lead to that action\n3. Assign a named owner to each new account for the first 30 days\n4. Call any account that has not reached the action by day 14\n5. Review the accounts that stalled every month and fix the most common reason\n\nWhy this order works: one finished workflow teaches a customer more than ten emails.\n\nThe number to watch is time to first value, because it moves weeks before retention does, so there is still time to act.\n\nSave this for the next time customer onboarding comes up.\n\n#Onboarding #B2BSaaS"
+      ],
+      "templateId": "li-playbook",
+      "pillarKind": "playbook",
+      "topicId": "saas.onboarding",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-01-19",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-25",
+      "platform": "x",
+      "title": "Metric: time to first value",
+      "parts": [
+        "If you track one number for customer onboarding, make it time to first value.\n\nIt moves weeks before retention does, so there is still time to act."
+      ],
+      "templateId": "x-metric",
+      "pillarKind": "education",
+      "topicId": "saas.onboarding",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-19",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-26",
+      "platform": "x",
+      "title": "Result: weekly active teams per account",
+      "parts": [
+        "Weekly active teams per account: from [before] to [after].\n\nWhat made the difference was one change: [the change, in a few words]."
+      ],
+      "templateId": "x-proof",
+      "pillarKind": "proof",
+      "topicId": "saas.churn",
+      "stage": "decision",
+      "status": "draft",
+      "date": "2027-01-20",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-27",
+      "platform": "linkedin",
+      "title": "Which feature did you ship last year that nobody uses?",
+      "parts": [
+        "Which feature did you ship last year that nobody uses?\n\nWe ask because the same thing keeps coming up: new features launch loudly and get used by almost nobody.\n\nOur view: most features fail because they sit outside the job the user came to do.\n\n[Add one short example from your own work.]\n\nWhere do you disagree?\n\n#FeatureAdoption #B2BSaaS"
+      ],
+      "templateId": "li-discussion",
+      "pillarKind": "opinion",
+      "topicId": "saas.adoption",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-21",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-28",
+      "platform": "x",
+      "title": "Thread: feature adoption step by step",
+      "parts": [
+        "Feature adoption, in 5 steps:",
+        "First, the idea behind it: most features fail because they sit outside the job the user came to do.",
+        "Step 1: Name the existing workflow the feature belongs to.",
+        "Step 2: Put the entry point inside that workflow.",
+        "Step 3: Release to ten accounts that asked for it.",
+        "Step 4: Watch three of them use it without helping.",
+        "Step 5: Announce it widely only after they return to it in week two.",
+        "How to know it works: watch repeat use in week two.\n\nTrying a feature once is curiosity, using it again is adoption.",
+        "Save this for the next time feature adoption comes up."
+      ],
+      "templateId": "x-thread-playbook",
+      "pillarKind": "playbook",
+      "topicId": "saas.adoption",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-01-21",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-29",
+      "platform": "linkedin",
+      "title": "Why churn prevention goes wrong",
+      "parts": [
+        "Cancellations feel like a surprise every quarter.\n\nIt looks harmless at first. Then the team spends its energy on save calls instead of the cause.\n\nThe usual advice is that customers leave because of price.\n\nWhat works better is simpler: price is the reason people give when they never built a habit.\n\nStart small this week:\n→ List your last ten cancellations and the last useful thing each account did\n→ Find the behaviour that dropped first\n\nKnow someone dealing with this? Pass it on.\n\n#Churn #B2BSaaS"
+      ],
+      "templateId": "li-pas",
+      "pillarKind": "education",
+      "topicId": "saas.churn",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-22",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-30",
+      "platform": "x",
+      "title": "In one line: SaaS pricing",
+      "parts": [
+        "A clear limit people outgrow does more than a low price.\n\nWhere to start: interview five recent buyers about what they compared you with."
+      ],
+      "templateId": "x-oneliner",
+      "pillarKind": "education",
+      "topicId": "saas.pricing",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-22",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-31",
+      "platform": "linkedin",
+      "title": "Case study: the handoff from sales to customer success",
+      "parts": [
+        "[Type of client] came to us with a familiar problem: customers have to repeat everything they told sales.\n\nWhat it was costing them: trust drops in the first week, when it is hardest to win back.\n\nWhat we changed together:\n1. Ask sales why the customer bought now\n2. Ask what was promised, in the exact words used\n3. Ask who inside the account could block the rollout\n\nThe result: days from signature to kickoff went from [before] to [after] in [time period].\n\nWhat we would do differently: [one honest sentence].\n\nWant a second pair of eyes on it? Book a short call: [booking link]\n\n#SalesToCSHandoff #B2BSaaS"
+      ],
+      "templateId": "li-case",
+      "pillarKind": "proof",
+      "topicId": "saas.handoff",
+      "stage": "decision",
+      "status": "draft",
+      "date": "2027-01-25",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-32",
+      "platform": "x",
+      "title": "Ask your vendor about days from signature to kickoff",
+      "parts": [
+        "Buying help with the handoff from sales to customer success? Ask one question first:\n\n“Will this change days from signature to kickoff, or only report on it?”\n\nA good vendor will not need long to answer."
+      ],
+      "templateId": "x-buyer",
+      "pillarKind": "offer",
+      "topicId": "saas.handoff",
+      "stage": "decision",
+      "status": "draft",
+      "date": "2027-01-25",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-33",
+      "platform": "linkedin",
+      "title": "A 5-week plan for SaaS pricing",
+      "parts": [
+        "Every deal ends in a custom discount.\n\nYou can work on this without a big project. One change a week is enough:\n\nWeek 1: Interview five recent buyers about what they compared you with\nWeek 2: Choose one value metric customers already track\nWeek 3: Cut your plans to three\nWeek 4: Write down who may approve a discount and why\nWeek 5: Review win rates by plan after 90 days\n\nOne rule: do not start the next change until the last one has become a habit.\n\nWrite down average discount per deal before you begin, so you can see what moved.\n\nWhat would you add?\n\n#Pricing #B2BSaaS"
+      ],
+      "templateId": "li-weeks",
+      "pillarKind": "playbook",
+      "topicId": "saas.pricing",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-26",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-34",
+      "platform": "x",
+      "title": "Thread: the myth about customer onboarding",
+      "parts": [
+        "“More onboarding emails lead to better activation.”\n\nIt sounds right. It usually is not.",
+        "What people see: new accounts go quiet a few weeks after kickoff.",
+        "What it leads to: the renewal is lost months before anyone sees it on a dashboard.",
+        "What is going on underneath: one finished workflow teaches a customer more than ten emails.",
+        "So start here instead:\n\n1. Write down the one action that proves an account is getting value\n2. Remove every setup step that does not lead to that action",
+        "How do you know a new account is going to stick?"
+      ],
+      "templateId": "x-thread-myth",
+      "pillarKind": "opinion",
+      "topicId": "saas.onboarding",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-26",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-35",
+      "platform": "x",
+      "title": "Thread: case study on churn prevention",
+      "parts": [
+        "[Type of client] came to us with a familiar problem: cancellations feel like a surprise every quarter.",
+        "What it was costing them: the team spends its energy on save calls instead of the cause.",
+        "Change 1: List your last ten cancellations and the last useful thing each account did.",
+        "Change 2: Find the behaviour that dropped first.",
+        "Change 3: Set an alert on that behaviour, not on login counts.",
+        "The result: weekly active teams per account went from [before] to [after] in [time period].",
+        "What we would do differently: [one honest sentence].",
+        "If this sounds familiar, send us a message and tell us where you are stuck."
+      ],
+      "templateId": "x-thread-case",
+      "pillarKind": "proof",
+      "topicId": "saas.churn",
+      "stage": "decision",
+      "status": "draft",
+      "date": "2027-01-27",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-36",
+      "platform": "linkedin",
+      "title": "The one number for customer onboarding",
+      "parts": [
+        "If you track one number for customer onboarding, make it time to first value.\n\nThe reason: it moves weeks before retention does, so there is still time to act.\n\nYou do not need a new tool to start:\n\n→ Write down today's figure, even if it is a rough one\n→ Check it on the same day every week\n→ Note what changed when it moves\n\nThe trap is reaching for the usual fix. People assume that more onboarding emails lead to better activation. In practice, one finished workflow teaches a customer more than ten emails.\n\nHow do you know a new account is going to stick?\n\n#Onboarding #B2BSaaS"
+      ],
+      "templateId": "li-metric",
+      "pillarKind": "education",
+      "topicId": "saas.onboarding",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-28",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-37",
+      "platform": "x",
+      "title": "Three steps: feature adoption",
+      "parts": [
+        "Feature adoption, the short version:\n\n1. Name the existing workflow the feature belongs to\n2. Put the entry point inside that workflow\n3. Release to ten accounts that asked for it"
+      ],
+      "templateId": "x-list",
+      "pillarKind": "playbook",
+      "topicId": "saas.adoption",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-01-28",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-38",
+      "platform": "linkedin",
+      "title": "Free resource: feature adoption",
+      "parts": [
+        "The hidden cost of ignoring feature adoption: the roadmap fills up with things customers asked for and then ignored.\n\nWe made a one-page checklist for heads of customer success who want to fix this.\n\nInside:\n→ Name the existing workflow the feature belongs to\n→ Put the entry point inside that workflow\n→ Release to ten accounts that asked for it\n\nIt is for you if new features launch loudly and get used by almost nobody.\n\nIt is not for you if [who should skip it].\n\nComment “FEATURE” and we will send you the checklist.\n\n#FeatureAdoption #B2BSaaS"
+      ],
+      "templateId": "li-magnet",
+      "pillarKind": "offer",
+      "topicId": "saas.adoption",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-01-29",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-39",
+      "platform": "x",
+      "title": "Metric: days from signature to kickoff",
+      "parts": [
+        "If you track one number for the handoff from sales to customer success, make it days from signature to kickoff.\n\nMomentum fades quickly once the contract is signed."
+      ],
+      "templateId": "x-metric",
+      "pillarKind": "education",
+      "topicId": "saas.handoff",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-01-29",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-40",
+      "platform": "linkedin",
+      "title": "Myth: customers leave because of price",
+      "parts": [
+        "“Customers leave because of price.”\n\nIt sounds right. It usually is not.\n\nWhat holds up in practice: price is the reason people give when they never built a habit.\n\nThe myth survives because it is easy to act on. The real fix is quieter and starts here:\n\n→ List your last ten cancellations and the last useful thing each account did\n→ Find the behaviour that dropped first\n→ Set an alert on that behaviour, not on login counts\n\nYou will see the difference in weekly active teams per account.\n\nWhat was the earliest sign in your last cancellation?\n\n#Churn #B2BSaaS"
+      ],
+      "templateId": "li-myth",
+      "pillarKind": "opinion",
+      "topicId": "saas.churn",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-02-01",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-41",
+      "platform": "x",
+      "title": "In one line: customer onboarding",
+      "parts": [
+        "One finished workflow teaches a customer more than ten emails.\n\nWhere to start: write down the one action that proves an account is getting value."
+      ],
+      "templateId": "x-oneliner",
+      "pillarKind": "education",
+      "topicId": "saas.onboarding",
+      "stage": "awareness",
+      "status": "draft",
+      "date": "2027-02-01",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-42",
+      "platform": "linkedin",
+      "title": "Before and after: the handoff from sales to customer success",
+      "parts": [
+        "[Type of client] came to us with a familiar problem: customers have to repeat everything they told sales.\n\nBefore: trust drops in the first week, when it is hardest to win back.\n\nAfter: [what a normal week looks like for them now].\n\nThe bridge was a handful of habits:\n→ Ask sales why the customer bought now\n→ Ask what was promised, in the exact words used\n→ Ask who inside the account could block the rollout\n\nThe first thing to move was days from signature to kickoff: [before] to [after].\n\nIf this sounds familiar, send us a message and tell us where you are stuck.\n\n#SalesToCSHandoff #B2BSaaS"
+      ],
+      "templateId": "li-bridge",
+      "pillarKind": "proof",
+      "topicId": "saas.handoff",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-02-02",
+      "time": "08:30",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    },
+    {
+      "id": "example-43",
+      "platform": "x",
+      "title": "Thread: SaaS pricing step by step",
+      "parts": [
+        "SaaS pricing, in 5 steps:",
+        "First, the idea behind it: a clear limit people outgrow does more than a low price.",
+        "Step 1: Interview five recent buyers about what they compared you with.",
+        "Step 2: Choose one value metric customers already track.",
+        "Step 3: Cut your plans to three.",
+        "Step 4: Write down who may approve a discount and why.",
+        "Step 5: Review win rates by plan after 90 days.",
+        "How to know it works: watch average discount per deal.\n\nIt shows whether buyers understand the value before they negotiate.",
+        "Save this for the next time SaaS pricing comes up."
+      ],
+      "templateId": "x-thread-playbook",
+      "pillarKind": "playbook",
+      "topicId": "saas.pricing",
+      "stage": "consideration",
+      "status": "draft",
+      "date": "2027-02-02",
+      "time": "12:00",
+      "generated": true,
+      "updatedAt": "2027-01-04T08:00:00.000Z"
+    }
+  ]
+}
